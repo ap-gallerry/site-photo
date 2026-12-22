@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <h1>{{ title }}</h1>
+    {% if subtitle %}<p>{{ subtitle }}</p>{% endif %}
+  </header>
+
+  <main class="section">
+    {% if photos %}
+    <div class="gallery">
+      {% for p in photos %}
+      <figure class="gallery-item">
+        <img src="{{ p.thumb }}" data-full="{{ p.full }}" alt="{{ p.title }}" loading="lazy">
+      </figure>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p class="empty">Aucune photo pour le moment.</p>
+    {% endif %}
+  </main>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Fermer">&times;</button>
+    <div class="lightbox-loader">Chargement…</div>
+    <img class="lightbox-img" src="" alt="">
+  </div>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> {{ title }} — Tous droits réservés.</p>
+  </footer>
+
+  <script src="js/gallery.js"></script>
+</body>
+</html>

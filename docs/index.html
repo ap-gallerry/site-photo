@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>AP Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <h1>AP Gallery</h1>
+    <p>Portfolio photo</p>
+  </header>
+
+  <main class="section">
+    
+    <div class="gallery">
+      
+      <figure class="gallery-item">
+        <img src="https://res.cloudinary.com/l9tzitov/image/upload/c_limit,w_600,q_auto,f_auto/v1797934453/photos/concours-centrale-supelece" data-full="https://res.cloudinary.com/l9tzitov/image/upload/v1797934453/photos/concours-centrale-supelece.jpg" alt="concours-centrale-supelece" loading="lazy">
+      </figure>
+      
+      <figure class="gallery-item">
+        <img src="https://res.cloudinary.com/l9tzitov/image/upload/c_limit,w_600,q_auto,f_auto/v1797934454/photos/entreprise_mario" data-full="https://res.cloudinary.com/l9tzitov/image/upload/v1797934454/photos/entreprise_mario.png" alt="entreprise mario" loading="lazy">
+      </figure>
+      
+    </div>
+    
+  </main>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Fermer">&times;</button>
+    <div class="lightbox-loader">Chargement…</div>
+    <img class="lightbox-img" src="" alt="">
+  </div>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> AP Gallery — Tous droits réservés.</p>
+  </footer>
+
+  <script src="js/gallery.js"></script>
+</body>
+</html>

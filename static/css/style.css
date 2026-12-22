@@ -1,0 +1,108 @@
+/* ---------- Thème clair / crème ---------- */
+:root {
+  color-scheme: light;
+  --bg: #f6f1e7;
+  --surface: #fffdf8;
+  --text: #2a2622;
+  --muted: #7a7266;
+  --border: #e8e0d0;
+  --accent: #2a2622;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.hero { text-align: center; padding: 4.5rem 5vw 2.5rem; }
+.hero h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 600; letter-spacing: -0.02em; }
+.hero p { color: var(--muted); margin-top: 0.4rem; }
+
+.section { max-width: 1200px; margin: 0 auto; padding: 1.5rem 5vw 4rem; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.gallery-item {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--border);
+  cursor: zoom-in;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.gallery-item:hover { box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14); transform: translateY(-2px); }
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover; /* mets "contain" pour voir les images entières */
+  transition: transform 0.35s ease;
+}
+.gallery-item:hover img { transform: scale(1.04); }
+
+.empty { text-align: center; color: var(--muted); padding: 3rem 0; }
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(246, 241, 231, 0.97);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.lightbox.active { opacity: 1; pointer-events: auto; }
+
+.lightbox-img {
+  max-width: 95vw;
+  max-height: 92vh;
+  border-radius: 8px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  transition: opacity 0.2s ease;
+}
+.lightbox.loading .lightbox-img { opacity: 0.6; }
+
+.lightbox-loader {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.85rem;
+  color: var(--muted);
+  display: none;
+}
+.lightbox.loading .lightbox-loader { display: block; }
+
+.lightbox-close {
+  position: fixed;
+  top: 1rem;
+  right: 1.5rem;
+  background: none;
+  border: none;
+  font-size: 2.4rem;
+  line-height: 1;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.footer {
+  padding: 2rem 5vw;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}

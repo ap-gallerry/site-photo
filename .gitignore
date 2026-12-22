@@ -1,0 +1,7 @@
+# Secrets : ne jamais publier
+.env
+
+# Les originaux sont sur Cloudinary
+photos/
+__pycache__/
+.venv/
