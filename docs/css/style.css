@@ -1,6 +1,6 @@
 /* ---------- Thème clair / crème ---------- */
 :root {
-  color-scheme: light;
+  color-scheme: only light;
   --bg: #f6f1e7;
   --surface: #fffdf8;
   --text: #2a2622;
