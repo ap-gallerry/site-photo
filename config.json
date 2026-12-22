@@ -4,6 +4,6 @@
   "cloud_name": "l9tzitov",
   "cloudinary_folder": "photos",
   "thumb_width": 600,
-  "full_width": 2000,
-  "watermark_text": "AP Gallery"
+  "full_width": 0,
+  "watermark_text": ""
 }

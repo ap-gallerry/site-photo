@@ -49,7 +49,9 @@ def main() -> None:
     cloudinary.config(cloud_name=CLOUD, api_key=key, api_secret=secret, secure=True)
 
     thumb_t = [{"width": THUMB_W, "crop": "limit", "quality": "auto", "fetch_format": "auto"}]
-    full_t = [{"width": FULL_W, "height": FULL_W, "crop": "limit", "quality": "auto"}]
+    full_t = []
+    if FULL_W:
+        full_t.append({"width": FULL_W, "height": FULL_W, "crop": "limit", "quality": "auto"})
     if WATERMARK:
         full_t.append({
             "overlay": {"font_family": "Arial", "font_size": 46, "font_weight": "bold", "text": WATERMARK},
