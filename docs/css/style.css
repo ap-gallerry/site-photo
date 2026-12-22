@@ -1,11 +1,11 @@
 /* ---------- Thème clair / crème ---------- */
 :root {
   color-scheme: only light;
-  --bg: #f6f1e7;
-  --surface: #fffdf8;
+  --bg: #feeedb;
+  --surface: #faf0e6;
   --text: #2a2622;
   --muted: #7a7266;
-  --border: #e8e0d0;
+  --border: #faf0e6;
   --accent: #2a2622;
 }
 
@@ -19,7 +19,7 @@ body {
 }
 
 .hero { text-align: center; padding: 4.5rem 5vw 2.5rem; }
-.hero h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 600; letter-spacing: -0.02em; }
+.hero h1 { font-size: clamp(1.2rem, 3.5vw, 1.6rem); font-weight: 400; letter-spacing: -0.02em; }
 .hero p { color: var(--muted); margin-top: 0.4rem; }
 
 .section { max-width: 1200px; margin: 0 auto; padding: 1.5rem 5vw 4rem; }
@@ -60,7 +60,7 @@ body {
   align-items: center;
   justify-content: center;
   padding: 1rem;
-  background: rgba(246, 241, 231, 0.97);
+  background: #feeedb;
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.2s ease;

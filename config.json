@@ -1,6 +1,6 @@
 {
   "site_title": "AP Gallery",
-  "site_subtitle": "Portfolio photo",
+  "site_subtitle": "",
   "cloud_name": "l9tzitov",
   "cloudinary_folder": "photos",
   "thumb_transform": "c_limit,w_600,q_auto,f_auto",
