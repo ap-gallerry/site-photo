@@ -3,6 +3,7 @@
   "site_subtitle": "",
   "cloud_name": "l9tzitov",
   "cloudinary_folder": "photos",
-  "thumb_transform": "c_limit,w_600,q_auto,f_auto",
-  "full_transform": ""
+  "thumb_width": 600,
+  "full_width": 2000,
+  "watermark_text": "AP Gallery"
 }

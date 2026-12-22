@@ -58,6 +58,7 @@ def main() -> None:
                 unique_filename=False,
                 overwrite=False,
                 resource_type="image",
+                type="authenticated",
             )
         except Exception as e:
             print(f"[!] {p.name} : échec ({e})")
